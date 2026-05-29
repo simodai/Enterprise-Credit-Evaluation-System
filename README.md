@@ -19,28 +19,32 @@
 
 <table>
   <tr>
-    <td width="50%"><img src="screenshots/login_page.png" alt="登录界面" width="100%"/></td>
-    <td width="50%"><img src="screenshots/upload_page.png" alt="上传界面" width="100%"/></td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/simodai/Enterprise-Credit-Evaluation-System/master/screenshots/login_page.png" alt="登录界面" width="100%"/><br/>
+      <b>登录界面</b>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/simodai/Enterprise-Credit-Evaluation-System/master/screenshots/upload_page.png" alt="上传界面" width="100%"/><br/>
+      <b>PDF 上传界面</b>
+    </td>
   </tr>
   <tr>
-    <td align="center">登录界面</td>
-    <td align="center">PDF 上传界面</td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="screenshots/analysis_result.png" alt="AI分析结果" width="100%"/></td>
-    <td width="50%"><img src="screenshots/credit_evaluation.png" alt="信用评估" width="100%"/></td>
-  </tr>
-  <tr>
-    <td align="center">AI 财务数据提取</td>
-    <td align="center">智能信用评估</td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/simodai/Enterprise-Credit-Evaluation-System/master/screenshots/analysis_result.png" alt="AI分析结果" width="100%"/><br/>
+      <b>AI 财务数据提取</b>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://raw.githubusercontent.com/simodai/Enterprise-Credit-Evaluation-System/master/screenshots/credit_evaluation.png" alt="信用评估" width="100%"/><br/>
+      <b>智能信用评估</b>
+    </td>
   </tr>
 </table>
 
 ### 生成的信用报告
 
-<img src="screenshots/final_report.png" alt="信用评估报告" width="100%"/>
+<img src="https://raw.githubusercontent.com/simodai/Enterprise-Credit-Evaluation-System/master/screenshots/final_report.png" alt="信用评估报告" width="100%"/>
 
-<img src="screenshots/credit_report.jpg" alt="完整信用报告" width="100%"/>
+<img src="https://raw.githubusercontent.com/simodai/Enterprise-Credit-Evaluation-System/master/screenshots/credit_report.jpg" alt="完整信用报告" width="100%"/>
 
 ## 技术栈
 
